@@ -1,12 +1,12 @@
 [
   {
     "id": 1,
-    "text": "Rod SMP (dead)",
-    "link": "/minecraft"
+    "text": "Projects",
+    "link": "/projects"
   },
   {
     "id": 2,
-    "text": "Projects",
-    "link": "/projects"
+    "text": "Apps",
+    "link": "https://apps.omgrod.me/"
   }
 ]
